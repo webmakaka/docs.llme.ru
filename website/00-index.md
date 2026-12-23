@@ -1,12 +1,12 @@
 ---
 layout: page
-title: Large Language Model (LLM) Engineering
+title: Large Language Models (LLM) Engineering
 description: LLM Приступаем к копанию темы и сбору материалов
 keywords: LLM, курсы, примеры, совместное изучение
 permalink: /
 ---
 
-# Large Language Model (LLM) Engineering
+# Large Language Models (LLM) Engineering
 
 <br/>
 
@@ -41,6 +41,17 @@ https://lmarena.ai/
 // Интерактивный анализ и сравнение архитектурных графов нейросетевых моделей  
 https://hfviewer.com/compare/qwen3.6-27b-vs-qwen3.8-27b
 
+
+<br/>
+
+### [[YouTube][Stanford Online] Stanford CME295: Transformers and LLMs [ENG (+ Russian Audio Track), 2026]](https://www.youtube.com/playlist?list=PLakGfbKCei80)
+
+
+<br/>
+
+### [[YouTube][Stanford Online] Stanford CS329Z Engineering AI Agents [ENG (+ Russian Audio Track), 2026]](https://www.youtube.com/playlist?list=PLPRcF5HR02_U)
+
+
 <br/>
 
 ### [[YouTube][FreeCodeCamp][Vuk Rosic] Build & Train a GLM-5.3-Flash Model From Scratch with Python [ENG (+ Russian Audio Track), 2026]](https://www.youtube.com/watch?v=-gfgQfw2g_E)
@@ -61,15 +72,6 @@ https://hfviewer.com/compare/qwen3.6-27b-vs-qwen3.8-27b
 
 <img src="https://raw.githubusercontent.com/webmakaka/Build-a-Large-Language-Model-From-Scratch/refs/heads/main/img/Build-a-Large-Language-Model-From-Scratch.jpg" alt="Строим LLM с нуля" height="256px">
 
-<br/>
-
-### [YouTube][DataTalksClub] Free Course on Building LLM Applications with RAG, Agents & Vector Search [ENG, 2026]
-
-<br/>
-
-https://github.com/DataTalksClub/llm-zoomcamp/
-
-https://www.youtube.com/watch?v=7TuZTVwnmhk
 
 <br/>
 
