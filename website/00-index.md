@@ -44,6 +44,57 @@ https://hfviewer.com/compare/qwen3.6-27b-vs-qwen3.8-27b
 
 <br/>
 
+### [Подарки на НГ] 20 000 000 токенов Qwen4 на месяц от inferway.ai
+
+https://www.youtube.com/watch?v=x7rt41mMQkY
+
+
+<br/>
+
+### Free LLM API
+
+Не тестировалось в должной мере пока:
+
+https://freellmapi.co/models
+
+https://github.com/tashfeenahmed/freellmapi
+
+<br/>
+
+```shell
+$ git clone https://github.com/tashfeenahmed/freellmapi.git
+$ cd freellmapi
+$ npm install
+```
+
+<br/>
+
+```shell
+ENCRYPTION_KEY="$(node -e 'console.log(require("crypto").randomBytes(32).toString("hex"))')"
+printf "ENCRYPTION_KEY=%s\nPORT=3001\n" "$ENCRYPTION_KEY" > .env
+```
+
+<br/>
+
+```shell
+// dev-режим
+$ npm run dev
+```
+
+<br/>
+
+```shell
+// production-сборка
+$ npm run build
+$ node server/dist/index.js
+```
+
+https://www.youtube.com/watch?v=L2QydZPtQvo
+
+
+
+<br/>
+
 ### [[YouTube][Stanford Online] Stanford CME295: Transformers and LLMs [ENG (+ Russian Audio Track), 2026]](https://www.youtube.com/playlist?list=PLakGfbKCei80)
 
 
