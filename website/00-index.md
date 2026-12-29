@@ -31,20 +31,20 @@ t.me/matematika_org
 
 <br/>
 
-// LLM Leaderboard  
+### LLM Leaderboard  
 https://www.vellum.ai/llm-leaderboard  
 https://lmarena.ai/
 
 
 <br/>
 
-// Интерактивный анализ и сравнение архитектурных графов нейросетевых моделей  
+### Интерактивный анализ и сравнение архитектурных графов нейросетевых моделей  
 https://hfviewer.com/compare/qwen3.6-27b-vs-qwen3.8-27b
 
 
 <br/>
 
-### [Подарки на НГ] 20 000 000 токенов Qwen4 на месяц от inferway.ai
+### [Подарки на НГ] 20 000 000 токенов Qwen4 на месяц от inferway.ai (нужно успеть зарегаться до 31 декабря)
 
 https://www.youtube.com/watch?v=x7rt41mMQkY
 
@@ -57,6 +57,7 @@ https://www.youtube.com/watch?v=OERSXo3OgFw
 
 * literouter.com
 * orcarouter.ai
+* gethelli.ru (GLM 5.3)
 
 <br/>
 
