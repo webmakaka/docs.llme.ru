@@ -68,6 +68,8 @@ https://www.youtube.com/watch?v=OERSXo3OgFw
 
 ### Free LLM API
 
+https://www.youtube.com/watch?v=efAWvibT58M
+
 Не тестировалось в должной мере пока:
 
 https://freellmapi.co/models
