@@ -37,7 +37,7 @@ https://hfviewer.com/compare/qwen3.6-27b-vs-qwen3.8-27b
 
 <br/>
 
-### [Подарки на НГ] 
+### [Подарки на НГ] [дек.2026]
 
 DeepSeek V4.1 Flash & 1214 API Key | 10M FREE Tokens Daily (https://inferaft.com/dashboard)  
 https://www.youtube.com/watch?v=OERSXo3OgFw
@@ -45,13 +45,13 @@ https://www.youtube.com/watch?v=OERSXo3OgFw
 + зарегался:
 
 * literouter.com
-* orcarouter.ai
+* orcarouter.ai (требуется github аккаун с > 30 дней регистрацией)
 * gethelli.ru (GLM 5.3)
 * inferway.ai (Qwen4 35B-A3B Uncensored, 1,500,000 Free daily)
 
 <br/>
 
-### [Халявный DeepSeek 4.1] Провайдеры с бесплатными тарифами DeepSeek (которые запускаются без банковских карт)
+### [Халявный DeepSeek 4.1] Провайдеры с бесплатными тарифами DeepSeek (которые запускаются без банковских карт) [дек.2026]
 
 * OpenCode (opencode) — бесплатный пул моделей (уровень Zen) без регистрации, карт и рекламы, но с периодическими ограничениями промо-доступа.
 
