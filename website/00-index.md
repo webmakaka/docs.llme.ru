@@ -8,13 +8,6 @@ permalink: /
 
 # Large Language Models (LLM) Engineering
 
-<br/>
-
-### Предлоожения
-
-"Если есть чем поделиться, показать как нужно и вообще" (пообщаться).
-
-t.me/matematika_org
 
 <br/>
 
@@ -160,3 +153,9 @@ https://www.youtube.com/watch?v=3v43mnx31OQ&list=PL6Wui14DvQPwM6e8aFmNrQ3AigUSR1
 эл.почта:
 
 ![Marley](/img/a3333333mail.gif 'Marley')
+
+<br/>
+
+"Если есть чем поделиться, показать как нужно и вообще" (пообщаться).
+
+t.me/matematika_org
