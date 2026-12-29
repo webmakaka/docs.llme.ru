@@ -44,11 +44,7 @@ https://hfviewer.com/compare/qwen3.6-27b-vs-qwen3.8-27b
 
 <br/>
 
-### [Подарки на НГ] 20 000 000 токенов Qwen4 на месяц от inferway.ai (нужно успеть зарегаться до 31 декабря)
-
-https://www.youtube.com/watch?v=x7rt41mMQkY
-
-<br/>
+### [Подарки на НГ] 
 
 DeepSeek V4.1 Flash & 1214 API Key | 10M FREE Tokens Daily (https://inferaft.com/dashboard)  
 https://www.youtube.com/watch?v=OERSXo3OgFw
@@ -58,6 +54,7 @@ https://www.youtube.com/watch?v=OERSXo3OgFw
 * literouter.com
 * orcarouter.ai
 * gethelli.ru (GLM 5.3)
+* inferway.ai (Qwen4 35B-A3B Uncensored, 1,500,000 Free daily)
 
 <br/>
 
