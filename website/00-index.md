@@ -53,6 +53,10 @@ https://www.youtube.com/watch?v=x7rt41mMQkY
 DeepSeek V4.1 Flash & 1214 API Key | 10M FREE Tokens Daily (https://inferaft.com/dashboard)  
 https://www.youtube.com/watch?v=OERSXo3OgFw
 
++ зарегался:
+
+* literouter.com
+* orcarouter.ai
 
 <br/>
 
