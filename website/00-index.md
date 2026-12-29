@@ -48,6 +48,11 @@ https://hfviewer.com/compare/qwen3.6-27b-vs-qwen3.8-27b
 
 https://www.youtube.com/watch?v=x7rt41mMQkY
 
+<br/>
+
+DeepSeek V4.1 Flash & 1214 API Key | 10M FREE Tokens Daily (https://inferaft.com/dashboard)  
+https://www.youtube.com/watch?v=OERSXo3OgFw
+
 
 <br/>
 
