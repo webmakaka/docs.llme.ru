@@ -45,9 +45,11 @@ https://www.youtube.com/watch?v=OERSXo3OgFw
 + зарегался:
 
 * literouter.com
-* orcarouter.ai (требуется github аккаун с > 30 дней регистрацией)
 * gethelli.ru (GLM 5.3)
 * inferway.ai (Qwen4 35B-A3B Uncensored, 1,500,000 Free daily)
+* kitani.ai - qwen
+* orcarouter.ai (требуется github аккаун с > 30 дней регистрацией)
+
 
 <br/>
 
