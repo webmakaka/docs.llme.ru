@@ -49,6 +49,9 @@ https://www.youtube.com/watch?v=OERSXo3OgFw
 * inferway.ai (Qwen4 35B-A3B Uncensored, 1,500,000 Free daily)
 * kitani.ai - qwen
 * orcarouter.ai (требуется github аккаун с > 30 дней регистрацией)
+* https://vaaya.ai/free-llm-api (Deep Seek)
+* https://kafox.dev/models (Deep Seek)
+* https://apinex.bond/ (Deep Seek) ???
 
 
 <br/>
