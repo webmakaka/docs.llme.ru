@@ -52,13 +52,13 @@ https://www.youtube.com/watch?v=OERSXo3OgFw
 * https://vaaya.ai/free-llm-api (Deep Seek)
 * https://kafox.dev/models (Deep Seek)
 * https://apinex.bond/ (Deep Seek) ???
-
+* https://9key.cc/ (DGPT-6.2-Sol) 
 
 <br/>
 
 ### [Халявный DeepSeek 4.1] Провайдеры с бесплатными тарифами DeepSeek (которые запускаются без банковских карт) [дек.2026]
 
-* OpenCode (opencode) — бесплатный пул моделей (уровень Zen) без регистрации, карт и рекламы, но с периодическими ограничениями промо-доступа.
+* OpenCode (opencode) — бесплатный пул моделей. Без регистрации, карт и рекламы, но с периодическими ограничениями промо-доступа.
 
 * Clixad (clixad) — 300 000 кредитов в сутки с обновлением каждые 24 часа за счет рекламы в терминале; требует авторизацию через GitHub.
 
